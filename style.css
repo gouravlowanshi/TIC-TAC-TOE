@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.samediv{
+margin: 0;
+width: 100%;
+display: flex;
+background-color: rgb(255, 255, 255);
+justify-content: center;
+align-items: center;
+}
+.div1{
+margin: 0;
+
+}
+.div2{
+background-color: rgb(255, 255, 255);
+}
+.div3{
+background-color: rgb(255, 255, 255);
+}
+.box{
+    cursor: pointer;
+    display: flex;
+    text-align: center;
+    height:100px;
+    width: 100px;
+    border: 2px solid black;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(131, 162, 255);
+}
+.grandfather{
+    height: 100vh;
+  padding-top: 180px;
+  box-sizing: border-box;
+}
+.box10{
+    cursor: pointer;
+    display: flex;
+    text-align: center;
+    height:100px;
+    width: 100px;
+    border: 2px solid black;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(131, 162, 255);
+    margin-top: 30px;
+    width: 350px;
+    height: 50px;
+}
